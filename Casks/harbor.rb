@@ -1,12 +1,12 @@
 cask "harbor" do
   arch arm: "Apple-Silicon", intel: "Intel"
-  version "1.9.1"
+  version "1.10.0"
 
   on_arm do
-    sha256 "04f6216f539c800279e887b2fa1ce48c40be319dbb7be06243295f4a7095b730"
+    sha256 "a3846e9b29b23b2b92f46cb16b730225b078242085b62022b16f9160620931cd"
   end
   on_intel do
-    sha256 "f38003ae1ef6d4a2f2125852eedc2ab42c26bbd4b8d8915d8d1bf074ed2c13a3"
+    sha256 "6ae0b26789d34d5463553d607f05d679ed7f1f40f829262cc72fc8ca65c1a5c8"
   end
 
   url "https://github.com/thsnkhn/harbor/releases/download/v#{version}/Harbor-#{version}-#{arch}.dmg"
